@@ -10,8 +10,8 @@ if command -v fish &> /dev/null; then
 	fi
 fi
 
-# All the default Omarchy aliases and functions
+# All the default SigmaOS aliases and functions
 # (don't mess with these directly, just overwrite them here!)
-source ~/.local/share/omarchy/default/bash/rc
+source ~/.local/share/sigmaos/default/bash/rc
 
 # Add your own exports, aliases, and functions below.

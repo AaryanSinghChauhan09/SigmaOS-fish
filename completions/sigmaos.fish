@@ -1,12 +1,12 @@
-function __omarchy_complete
+function __sigmaos_complete
     set -l tokens (commandline -opc)
 
-    set -l omarchy_path (command -v omarchy 2>/dev/null); or return 0
-    set -l resolved (realpath -- $omarchy_path 2>/dev/null); or set resolved $omarchy_path
+    set -l sigmaos_path (command -v sigmaos 2>/dev/null); or return 0
+    set -l resolved (realpath -- $sigmaos_path 2>/dev/null); or set resolved $sigmaos_path
     set -l bin_dir (dirname -- $resolved)
     test -d $bin_dir; or return 0
 
-    set -l prefix omarchy
+    set -l prefix sigmaos
     set -l positional_count 0
     for tok in $tokens[2..]
         test -z "$tok"; and continue
@@ -45,4 +45,4 @@ function __omarchy_complete
     end
 end
 
-complete -c omarchy -f -a '(__omarchy_complete)'
+complete -c sigmaos -f -a '(__sigmaos_complete)'
