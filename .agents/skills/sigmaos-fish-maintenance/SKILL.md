@@ -1,6 +1,6 @@
 ---
 name: sigmaos-fish-maintenance
-description: Maintain SigmaOS-fish (sigmaos): Maintain SigmaOS-fish implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-fish (sigmaos): Maintain SigmaOS-fish implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-fish Maintenance & Parity Skill
