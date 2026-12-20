@@ -1,6 +1,6 @@
 # SigmaOS-fish
 
-SigmaOS -fish component.
+> Forked from AaryanSinghChauhan09/SigmaOS-fish (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
