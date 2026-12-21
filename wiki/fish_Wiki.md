@@ -1,6 +1,6 @@
 # SigmaOS-fish Component Wiki
 
-SigmaOS SigmaOS-fish component
+Fish config & plugins
 
 ## Overview
 
