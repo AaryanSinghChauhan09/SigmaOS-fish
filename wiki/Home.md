@@ -1,7 +1,5 @@
 # SigmaOS-fish
 
-> Forked from AaryanSinghChauhan09/SigmaOS-fish (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-fish` is a SigmaOS component repository. It follows the fleet-wide
