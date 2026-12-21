@@ -1,6 +1,6 @@
 [component]
 name = "fish"
-description = "> Forked from AaryanSinghChauhan09/SigmaOS-fish (MIT). See `SIGMAOS_FORK.md`"
+description = "Fish config & plugins"
 id = "sigmaos-fish"
 kind = "component"
 license = "GPL-3.0-or-later"
