@@ -1,5 +1,5 @@
 [component]
-name = "fish"
+name = "SigmaOS-fish"
 description = "Fish config & plugins"
 id = "sigmaos-fish"
 kind = "component"
