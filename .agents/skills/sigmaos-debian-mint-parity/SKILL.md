@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-fish (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-fish (sigmaos, Shell).
 ---
 
 # SigmaOS-fish — Debian & Linux Mint Parity Skill
